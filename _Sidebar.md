@@ -1,4 +1,2 @@
 - Guides
-  - [[Getting Started]]
-  - [[Advanced]]
 - [[Home]]
