@@ -1,2 +1,3 @@
-- Guides
 - [[Home]]
+- [[Storefront]]
+  - [[Setting up]]
