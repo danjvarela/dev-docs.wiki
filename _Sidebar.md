@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Storefront]]
+- Storefront
   - [[Setting up]]
-- [[Infrastructure]]
+- Infrastructure
   - [[Pulling database]]
